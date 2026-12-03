@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual da Marca · STRYP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Fredoka:wght@500;600;700&family=Caveat+Brush&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --preto:#0d0d0d;
+    --branco:#ffffff;
+    --cinza:#8C8480;
+    --off-white:#F2EAE3;
+    --quase-branco:#F9F9F9;
+    --bordo:#51182d;
+    --rosa:#F2A0B8;
+    --gray-border:#e3ddd6;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--branco);
+    color:var(--preto);
+    font-family:"Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.5;
+  }
+  .wrap{ max-width:1120px; margin:0 auto; padding:0 32px; }
+
+  /* NAV */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,.90);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--gray-border);
+  }
+  nav .wrap{ display:flex; align-items:center; justify-content:space-between; height:68px; padding-top:0; padding-bottom:0; }
+  nav .brandmini{ display:flex; align-items:center; gap:10px; font-weight:700; font-size:14px; letter-spacing:.02em; }
+  nav .brandmini img{ height:26px; width:auto; }
+  nav ul{ list-style:none; display:flex; gap:26px; margin:0; padding:0; }
+  nav a{ color:var(--preto); text-decoration:none; font-size:13.5px; font-weight:600; }
+  nav a:hover{ color:var(--bordo); }
+
+  /* HERO */
+  .hero{
+    background:linear-gradient(180deg,var(--off-white) 0%, #ffffff 100%);
+    padding:100px 0 86px 0;
+    text-align:center;
+    border-bottom:1px solid var(--gray-border);
+  }
+  .hero .eyebrow{
+    text-transform:uppercase; font-size:13px; letter-spacing:.14em; color:var(--cinza); font-weight:600; margin-bottom:30px;
+  }
+  .hero img.mark{ height:90px; width:auto; margin-bottom:30px; }
+  .hero h1{ font-family:"Unbounded", sans-serif; font-size:40px; font-weight:700; letter-spacing:-0.01em; margin:0 0 16px 0; }
+  .hero p{ font-size:17px; color:var(--cinza); max-width:560px; margin:0 auto; }
+
+  section{ padding:92px 0; border-bottom:1px solid var(--gray-border); }
+  section:last-of-type{ border-bottom:none; }
+  .kicker{ font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--bordo); margin-bottom:14px; }
+  h2{ font-family:"Unbounded", sans-serif; font-size:32px; font-weight:600; letter-spacing:-0.005em; margin:0 0 16px 0; }
+  .lede{ font-size:16.5px; color:#4a4442; max-width:680px; margin:0 0 46px 0; }
+
+  /* IDENTIDADE */
+  .id-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .id-card{ background:var(--quase-branco); border:1px solid var(--gray-border); border-radius:20px; overflow:hidden; }
+  .id-card .stage{ height:200px; display:flex; align-items:center; justify-content:center; background:#fff; padding:28px; border-bottom:1px solid var(--gray-border); }
+  .id-card .stage img{ max-width:78%; max-height:78%; }
+  .id-card .cap{ padding:20px 22px 24px 22px; }
+  .id-card .cap h4{ margin:0 0 6px 0; font-size:16px; font-family:"Unbounded", sans-serif; font-weight:600; }
+  .id-card .cap p{ margin:0; font-size:13.5px; color:var(--cinza); line-height:1.6; }
+
+  .rules{ margin-top:36px; display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+  .rule{ background:var(--off-white); border-radius:16px; padding:24px 26px; }
+  .rule .num{ font-size:12px; font-weight:700; color:var(--bordo); letter-spacing:.05em; text-transform:uppercase; margin-bottom:8px; }
+  .rule p{ margin:0; font-size:14px; color:#4a4442; line-height:1.6; }
+
+  /* CORES */
+  .color-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+  .swatch{ border-radius:18px; overflow:hidden; border:1px solid var(--gray-border); }
+  .swatch .block{ height:120px; }
+  .swatch .info{ padding:18px 20px; background:#fff; }
+  .swatch .role{ font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--cinza); margin-bottom:4px; }
+  .swatch .name{ font-size:17px; font-weight:600; margin-bottom:2px; font-family:"Unbounded", sans-serif; }
+  .swatch .hex{ font-size:13px; color:var(--cinza); font-family:"SF Mono", Menlo, monospace; margin-bottom:10px; }
+  .swatch .use{ font-size:12.5px; color:#4a4442; line-height:1.5; }
+
+  /* TIPOGRAFIA */
+  .type-note{ background:var(--preto); color:#fff; border-radius:22px; padding:32px 36px; margin-bottom:44px; font-size:14.5px; line-height:1.75; }
+  .type-note b{ color:#fff; }
+  .type-note .muted{ color:#b9b2ad; }
+  .type-trio{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .type-card{ background:var(--quase-branco); border:1px solid var(--gray-border); border-radius:20px; padding:30px 28px; }
+  .type-card .role{ font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--cinza); margin-bottom:16px; }
+  .type-card .sample{ margin:0 0 14px 0; line-height:1.15; color:var(--preto); }
+  .type-card.primaria .sample{ font-family:"Unbounded", sans-serif; font-weight:700; font-size:32px; }
+  .type-card.secundaria .sample{ font-family:"Fredoka", sans-serif; font-weight:600; font-size:36px; }
+  .type-card.terciaria .sample{ font-family:"Caveat Brush", cursive; font-size:40px; color:var(--bordo); }
+  .type-card .meta{ font-size:12.5px; color:var(--cinza); line-height:1.5; }
+
+  /* POSICIONAMENTO */
+  .pv-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-bottom:20px; }
+  .pv-card{ background:var(--off-white); border-radius:16px; padding:26px 28px; }
+  .pv-card .num{ font-size:12px; font-weight:700; color:var(--bordo); letter-spacing:.05em; text-transform:uppercase; margin-bottom:10px; }
+  .pv-card p{ margin:0; font-size:14.5px; color:#3a3836; line-height:1.65; }
+  .archetype-block{ background:var(--preto); color:#fff; border-radius:22px; padding:34px 38px; margin-bottom:20px; }
+  .archetype-block h3{ margin:0 0 16px 0; font-size:17px; font-family:"Unbounded", sans-serif; font-weight:600; }
+  .arch-row{ display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+  .arch-item .tag{ display:inline-block; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--rosa); margin-bottom:8px; }
+  .arch-item .name{ font-size:16.5px; font-weight:600; margin-bottom:8px; font-family:"Unbounded", sans-serif; }
+  .arch-item p{ margin:0; font-size:13.5px; line-height:1.65; color:#d7d2cf; }
+
+  .values-block{ background:var(--bordo); color:#fff; border-radius:24px; padding:42px; }
+  .values-block h3{ margin:0 0 18px 0; font-size:19px; font-family:"Unbounded", sans-serif; font-weight:600; }
+  .pill-row{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:26px; }
+  .pill{ font-size:13px; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3); border-radius:100px; padding:7px 16px; }
+  .voice-note{ font-size:14.5px; line-height:1.7; color:var(--off-white); border-top:1px solid rgba(255,255,255,.25); padding-top:22px; margin-bottom:22px; }
+  .voice-note b{ color:#fff; }
+  .voice-examples{ display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+  .voice-examples h4{ font-size:12px; text-transform:uppercase; letter-spacing:.05em; margin:0 0 12px 0; color:var(--rosa); }
+  .voice-examples ul{ list-style:none; margin:0; padding:0; }
+  .voice-examples li{ font-size:13.5px; line-height:1.6; margin-bottom:8px; color:var(--off-white); }
+
+  /* APLICAÇÕES */
+  .app-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:48px; }
+  .app-tile{ height:180px; border-radius:18px; display:flex; align-items:center; justify-content:center; border:1px solid var(--gray-border); }
+  .app-tile img{ max-width:68%; max-height:58%; }
+  .donts{ display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  .dont{ display:flex; gap:14px; align-items:flex-start; background:var(--off-white); border-radius:14px; padding:18px 20px; }
+  .dont .x{ color:var(--bordo); font-weight:700; font-size:15px; flex-shrink:0; }
+  .dont p{ margin:0; font-size:13.5px; color:#3a3836; line-height:1.55; }
+
+  /* MOCKUPS */
+  .mockup-grid{ column-count:3; column-gap:22px; }
+  .mockup-item{ break-inside:avoid; margin-bottom:22px; border-radius:20px; overflow:hidden; border:1px solid var(--gray-border); background:var(--quase-branco); }
+  .mockup-item img{ display:block; width:100%; height:auto; }
+  .mockup-item .cap{ padding:14px 18px 18px 18px; }
+  .mockup-item .cap p{ margin:0; font-size:13px; font-weight:600; color:var(--preto); }
+
+  /* DOWNLOADS */
+  .dl-sub{ font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--cinza); margin:0 0 10px 0; }
+  .dl-sub.second{ margin-top:18px; }
+  .dl-group{ margin-bottom:36px; }
+  .dl-group h4{ font-size:14px; text-transform:uppercase; letter-spacing:.05em; color:var(--cinza); margin:0 0 16px 0; font-family:"Unbounded", sans-serif; }
+  .dl-row{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .dl-row.two{ grid-template-columns:repeat(2,1fr); }
+  .dl-item{ display:flex; align-items:center; justify-content:space-between; background:var(--quase-branco); border:1px solid var(--gray-border); border-radius:14px; padding:16px 20px; text-decoration:none; color:var(--preto); }
+  .dl-item:hover{ border-color:var(--bordo); }
+  .dl-item .lbl{ font-size:13.5px; font-weight:600; }
+  .dl-item .ic{ font-size:16px; color:var(--bordo); }
+
+  footer{ padding:50px 0; text-align:center; color:var(--cinza); font-size:13px; }
+
+  @media (max-width:860px){
+    .id-grid, .color-grid, .type-trio, .app-grid, .dl-row, .donts, .rules{ grid-template-columns:1fr; }
+    .pv-grid, .arch-row, .voice-examples{ grid-template-columns:1fr; }
+    .mockup-grid{ column-count:1; }
+    nav ul{ display:none; }
+    .hero h1{ font-size:30px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brandmini">
+      <img src="assets/icone-preto.svg" alt="Ícone STRYP">
+      <span>STRYP</span>
+    </div>
+    <ul>
+      <li><a href="#identidade">Identidade</a></li>
+      <li><a href="#cores">Cores</a></li>
+      <li><a href="#tipografia">Tipografia</a></li>
+      <li><a href="#posicionamento">Posicionamento</a></li>
+      <li><a href="#aplicacoes">Aplicações</a></li>
+      <li><a href="#mockups">Mockups</a></li>
+      <li><a href="#downloads">Downloads</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">STRYP · Moda Street Feminina · Loma Studio Marketing</div>
+    <img class="mark" src="assets/logo-horizontal-preto.svg" alt="Logotipo STRYP">
+    <h1>Manual da Marca</h1>
+    <p>Como usar a identidade visual da STRYP: logotipo, cores, tipografia e aplicações, em um só lugar de referência.</p>
+  </div>
+</header>
+
+<section id="identidade">
+  <div class="wrap">
+    <div class="kicker">01 · Identidade</div>
+    <h2>O nome e as versões do logotipo</h2>
+    <p class="lede">STRYP é uma grafia autoral inspirada no conceito de stripped: despir-se das pretensões, dos padrões e da necessidade de caber em uma definição. Pronúncia: /straip/. Use sempre os arquivos oficiais abaixo, nunca redesenhe o símbolo nem digite o nome da marca em outra fonte.</p>
+
+    <div class="id-grid">
+      <div class="id-card">
+        <div class="stage"><img src="assets/logo-horizontal-preto.svg" alt="Logotipo horizontal STRYP"></div>
+        <div class="cap"><h4>Logotipo horizontal</h4><p>Versão principal, símbolo "S" e nome lado a lado. Use sempre que houver espaço largo: site, embalagens, assinatura de e-mail, papelaria.</p></div>
+      </div>
+      <div class="id-card">
+        <div class="stage"><img src="assets/wordmark-bordo.svg" alt="Wordmark STRYP"></div>
+        <div class="cap"><h4>Wordmark "STRYP"</h4><p>O nome estilizado, com tipografia própria e marca registrada destacada. Para espaços mais estreitos ou quando o símbolo já aparece em outro lugar da peça.</p></div>
+      </div>
+      <div class="id-card">
+        <div class="stage"><img src="assets/icone-preto.svg" alt="Ícone S isolado"></div>
+        <div class="cap"><h4>Ícone "S" isolado</h4><p>O S como referência direta da marca. Para favicon, foto de perfil, tags pequenas e aplicações onde o nome completo não cabe.</p></div>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="rule"><div class="num">Área de respiro</div><p>Deixe sempre, ao redor do logotipo, um espaço livre de no mínimo a altura do símbolo "S". Nada de texto, borda ou outro elemento mais perto que isso.</p></div>
+      <div class="rule"><div class="num">Tamanho mínimo</div><p>Abaixo de 24px de altura (digital) ou 1,5cm (impresso), use o ícone "S" isolado, não a versão completa com o nome.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cores">
+  <div class="wrap">
+    <div class="kicker">02 · Cores</div>
+    <h2>Paleta Bordô e Rosa</h2>
+    <p class="lede">O bordô carrega o reconhecimento da marca. O preto dá força e contraste. O rosa entra pontualmente para trazer feminilidade e destaque, sem deixar a identidade delicada demais. O off-white equilibra a composição e cria áreas de respiro.</p>
+
+    <div class="color-grid">
+      <div class="swatch">
+        <div class="block" style="background:#51182d;"></div>
+        <div class="info">
+          <div class="role">Cor principal</div>
+          <div class="name">Bordô</div>
+          <div class="hex">#51182D · RGB 81,24,45</div>
+          <div class="use">Logotipo, botões principais, peças de maior peso.</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="block" style="background:#0d0d0d;"></div>
+        <div class="info">
+          <div class="role">Cor secundária</div>
+          <div class="name">Black</div>
+          <div class="hex">#0D0D0D · RGB 13,13,13</div>
+          <div class="use">Textos, fundo escuro, força e contraste.</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="block" style="background:#F2A0B8;"></div>
+        <div class="info">
+          <div class="role">Cor de apoio</div>
+          <div class="name">Rosa</div>
+          <div class="hex">#F2A0B8 · RGB 242,160,184</div>
+          <div class="use">Marca registrada, pequenos destaques. Nunca como cor principal.</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="block" style="background:#8C8480;"></div>
+        <div class="info">
+          <div class="role">Neutro</div>
+          <div class="name">Cinza</div>
+          <div class="hex">#8C8480 · RGB 140,132,128</div>
+          <div class="use">Textos secundários, elementos de apoio.</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="block" style="background:#F2EAE3; border-bottom:1px solid var(--gray-border);"></div>
+        <div class="info">
+          <div class="role">Neutro claro</div>
+          <div class="name">Off-white</div>
+          <div class="hex">#F2EAE3 · RGB 242,234,227</div>
+          <div class="use">Fundo de peças impressas e digitais.</div>
+        </div>
+      </div>
+      <div class="swatch">
+        <div class="block" style="background:#F9F9F9; border-bottom:1px solid var(--gray-border);"></div>
+        <div class="info">
+          <div class="role">Neutro claro</div>
+          <div class="name">Quase-branco</div>
+          <div class="hex">#F9F9F9 · RGB 249,249,249</div>
+          <div class="use">Fundo alternativo, mais frio que o off-white.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tipografia">
+  <div class="wrap">
+    <div class="kicker">03 · Tipografia</div>
+    <h2>Três fontes, três papéis</h2>
+    <p class="lede">A tipografia da marca tem três camadas: uma para títulos, uma para destaques com personalidade e uma para toques manuscritos. O nome "STRYP" em si é sempre o arquivo oficial do logotipo, nunca digitado em outra fonte.</p>
+
+    <div class="type-note">
+      <b>As fontes oficiais da marca são Helotypo (títulos), Welly (destaques) e Zesty Scribs (toques manuscritos)</b>, fontes pagas de uso exclusivo da STRYP.
+      <div class="muted" style="margin-top:12px;">Como essas três fontes não estão disponíveis no Google Fonts, este manual usa substitutas gratuitas com personalidade parecida apenas para fins de demonstração: Unbounded no lugar de Helotypo, Fredoka no lugar de Welly e Caveat Brush no lugar de Zesty Scribs. Ao produzir peças reais da marca, use sempre os arquivos originais das três fontes.</div>
+    </div>
+
+    <div class="type-trio">
+      <div class="type-card primaria">
+        <div class="role">Primária · Títulos</div>
+        <div class="sample">Aa</div>
+        <div class="meta">Helotypo (substituta: Unbounded) · geométrica e forte, para headlines e destaques grandes.</div>
+      </div>
+      <div class="type-card secundaria">
+        <div class="role">Secundária · Destaques</div>
+        <div class="sample">Aa</div>
+        <div class="meta">Welly (substituta: Fredoka) · redonda e descontraída, para chamadas e elementos de apoio.</div>
+      </div>
+      <div class="type-card terciaria">
+        <div class="role">Terciária · Manuscrita</div>
+        <div class="sample">Rare &amp; Proud</div>
+        <div class="meta">Zesty Scribs (substituta: Caveat Brush) · traço de pincel, para assinaturas e toques espontâneos.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="posicionamento">
+  <div class="wrap">
+    <div class="kicker">04 · Posicionamento</div>
+    <h2>Para onde a marca aponta, e como ela se comunica</h2>
+    <p class="lede">A STRYP é uma marca de moda street feminina, com influência da moda gringa e modelagens oversized, criada para mulheres que transitam naturalmente entre diferentes estilos. Seu posicionamento une dois pontos que normalmente aparecem separados no mercado: identidade de marca forte e preço acessível, sem parecer barata nem assumir um posicionamento de luxo.</p>
+
+    <div class="pv-grid">
+      <div class="pv-card">
+        <div class="num">Missão</div>
+        <p>Dar liberdade para cada mulher se vestir como quiser, sem precisar escolher um único estilo.</p>
+      </div>
+      <div class="pv-card">
+        <div class="num">Visão</div>
+        <p>Ser uma marca de referência em moda street feminina, reconhecida por unir identidade, autenticidade e preço acessível.</p>
+      </div>
+    </div>
+
+    <div class="archetype-block">
+      <h3>Arquétipos da marca</h3>
+      <div class="arch-row">
+        <div class="arch-item">
+          <div class="tag">Principal · O Criador</div>
+          <div class="name">Expressão sem pedir permissão</div>
+          <p>A marca existe para quem cria o próprio estilo em vez de seguir um pronto. Original, autoral e à vontade para misturar referências até formar algo só seu.</p>
+        </div>
+        <div class="arch-item">
+          <div class="tag">Secundário · O Fora da Lei</div>
+          <div class="name">Quebra o padrão, não a atitude</div>
+          <p>A STRYP não pede desculpas por fugir da fórmula. Questiona o óbvio, assume a liberdade de não caber em uma única definição e veste quem também não cabe.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="values-block">
+      <h3>Valores que a marca não abre mão</h3>
+      <div class="pill-row">
+        <span class="pill">Liberdade</span>
+        <span class="pill">Autenticidade</span>
+        <span class="pill">Expressão</span>
+        <span class="pill">Originalidade</span>
+        <span class="pill">Atitude</span>
+        <span class="pill">Acessibilidade</span>
+      </div>
+      <div class="voice-note"><b>Tom de voz:</b> a STRYP fala de forma direta, próxima e natural, como uma conversa entre amigas, nunca como uma empresa tentando parecer jovem. Frases curtas, atitude e segurança. Gírias podem aparecer quando forem naturais, mas não devem ser usadas só para tentar parecer "Gen Z".</div>
+      <div class="voice-examples">
+        <div>
+          <h4>Use frases assim</h4>
+          <ul>
+            <li>"Hoje você acordou qual versão?"</li>
+            <li>"Não escolhe. Mistura."</li>
+            <li>"Seu estilo não precisa fazer sentido pra ninguém além de você."</li>
+            <li>"Uma peça. Mil versões suas."</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Evite frases assim</h4>
+          <ul>
+            <li>"Corre, meninas!!!"</li>
+            <li>"Você PRECISA ter essa peça!"</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="aplicacoes">
+  <div class="wrap">
+    <div class="kicker">05 · Aplicações</div>
+    <h2>Onde e como usar</h2>
+    <p class="lede">O logotipo tem três combinações oficiais de fundo e cor. Escolha pela cor do fundo, nunca aplique uma cor que não esteja na paleta.</p>
+
+    <div class="app-grid">
+      <div class="app-tile" style="background:#0d0d0d;"><img src="assets/logo-horizontal-branco.svg" alt="Logotipo sobre preto"></div>
+      <div class="app-tile" style="background:#F2EAE3;"><img src="assets/logo-horizontal-bordo.svg" alt="Logotipo sobre off-white"></div>
+      <div class="app-tile" style="background:#fff;"><img src="assets/logo-horizontal-preto.svg" alt="Logotipo sobre branco"></div>
+    </div>
+
+    <div class="donts">
+      <div class="dont"><span class="x">✕</span><p>Não distorcer, inclinar ou esticar o logotipo.</p></div>
+      <div class="dont"><span class="x">✕</span><p>Não usar cores fora da paleta oficial.</p></div>
+      <div class="dont"><span class="x">✕</span><p>Não aplicar sombra, contorno ou efeito 3D.</p></div>
+      <div class="dont"><span class="x">✕</span><p>Não colocar sobre foto ou fundo que dificulte a leitura.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mockups">
+  <div class="wrap">
+    <div class="kicker">06 · Mockups</div>
+    <h2>A marca aplicada em peças reais</h2>
+    <p class="lede">Simulações de como a identidade se comporta em vestuário, acessórios e papelaria, para visualizar a marca fora da tela.</p>
+
+    <div class="mockup-grid">
+      <div class="mockup-item"><img src="assets/mockup-tshirt.jpg" alt="Camiseta STRYP"><div class="cap"><p>Camiseta oversized, frente e verso</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-bone.jpg" alt="Boné STRYP"><div class="cap"><p>Boné</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-garrafa.jpg" alt="Garrafa STRYP"><div class="cap"><p>Garrafa térmica</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-bolsa.jpg" alt="Tote bag STRYP"><div class="cap"><p>Tote bag</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-pins.jpg" alt="Pins STRYP"><div class="cap"><p>Pins esmaltados</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-bone-pins.jpg" alt="Boné com pins STRYP"><div class="cap"><p>Boné, detalhe dos pins</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-papelaria.jpg" alt="Papelaria STRYP"><div class="cap"><p>Papelaria e acessórios</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="downloads">
+  <div class="wrap">
+    <div class="kicker">07 · Downloads</div>
+    <h2>Arquivos oficiais</h2>
+    <p class="lede">Baixe em SVG, vetor sem perda de qualidade em nenhum tamanho, para impressão e peças grandes. Ou baixe em PNG, pronto para usar direto em posts, documentos e apresentações, já com fundo transparente.</p>
+
+    <div class="dl-group">
+      <h4>Logotipo horizontal (S + STRYP)</h4>
+      <div class="dl-sub">Vetor · SVG</div>
+      <div class="dl-row">
+        <a class="dl-item" href="assets/logo-horizontal-preto.svg" download><span class="lbl">Preto (padrão)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/logo-horizontal-branco.svg" download><span class="lbl">Branco</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/logo-horizontal-bordo.svg" download><span class="lbl">Bordô</span><span class="ic">↓</span></a>
+      </div>
+      <div class="dl-sub second">Imagem · PNG</div>
+      <div class="dl-row">
+        <a class="dl-item" href="assets/logo-horizontal-preto.png" download><span class="lbl">Preto (padrão)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/logo-horizontal-branco.png" download><span class="lbl">Branco</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/logo-horizontal-bordo.png" download><span class="lbl">Bordô</span><span class="ic">↓</span></a>
+      </div>
+    </div>
+
+    <div class="dl-group">
+      <h4>Ícone "S" isolado</h4>
+      <div class="dl-sub">Vetor · SVG</div>
+      <div class="dl-row">
+        <a class="dl-item" href="assets/icone-preto.svg" download><span class="lbl">Preto (padrão)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/icone-branco.svg" download><span class="lbl">Branco</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/icone-bordo.svg" download><span class="lbl">Bordô</span><span class="ic">↓</span></a>
+      </div>
+      <div class="dl-sub second">Imagem · PNG</div>
+      <div class="dl-row">
+        <a class="dl-item" href="assets/icone-preto.png" download><span class="lbl">Preto (padrão)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/icone-branco.png" download><span class="lbl">Branco</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/icone-bordo.png" download><span class="lbl">Bordô</span><span class="ic">↓</span></a>
+      </div>
+    </div>
+
+    <div class="dl-group">
+      <h4>Wordmark "STRYP"</h4>
+      <div class="dl-sub">Vetor · SVG</div>
+      <div class="dl-row">
+        <a class="dl-item" href="assets/wordmark-bordo.svg" download><span class="lbl">Bordô (padrão)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/wordmark-preto.svg" download><span class="lbl">Preto</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/wordmark-branco.svg" download><span class="lbl">Branco</span><span class="ic">↓</span></a>
+      </div>
+      <div class="dl-sub second">Imagem · PNG</div>
+      <div class="dl-row">
+        <a class="dl-item" href="assets/wordmark-bordo.png" download><span class="lbl">Bordô (padrão)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/wordmark-preto.png" download><span class="lbl">Preto</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/wordmark-branco.png" download><span class="lbl">Branco</span><span class="ic">↓</span></a>
+      </div>
+    </div>
+
+    <div class="dl-group">
+      <h4>Símbolo (mão da paz)</h4>
+      <div class="dl-sub">Vetor · SVG</div>
+      <div class="dl-row two">
+        <a class="dl-item" href="assets/simbolo-padrao.svg" download><span class="lbl">Padrão (rosa + bordô)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/simbolo-claro.svg" download><span class="lbl">Claro (branco + bordô)</span><span class="ic">↓</span></a>
+      </div>
+      <div class="dl-sub second">Imagem · PNG</div>
+      <div class="dl-row two">
+        <a class="dl-item" href="assets/simbolo-padrao.png" download><span class="lbl">Padrão (rosa + bordô)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/simbolo-claro.png" download><span class="lbl">Claro (branco + bordô)</span><span class="ic">↓</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>STRYP · Loma Studio Marketing · Manual da Marca</footer>
+
+</body>
+</html>
