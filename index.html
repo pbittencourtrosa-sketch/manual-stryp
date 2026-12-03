@@ -152,12 +152,20 @@
   .dl-item .lbl{ font-size:13.5px; font-weight:600; }
   .dl-item .ic{ font-size:16px; color:var(--bordo); }
 
+  .stk-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+  .stk-item{ display:flex; flex-direction:column; align-items:center; gap:10px; background:var(--quase-branco); border:1px solid var(--gray-border); border-radius:14px; padding:18px 14px 14px; text-decoration:none; color:var(--preto); }
+  .stk-item:hover{ border-color:var(--bordo); }
+  .stk-item img{ height:110px; width:100%; object-fit:contain; }
+  .stk-item .lbl{ font-size:13px; font-weight:600; display:flex; gap:8px; align-items:center; }
+  .stk-item .lbl .ic{ color:var(--bordo); }
+
   footer{ padding:50px 0; text-align:center; color:var(--cinza); font-size:13px; }
 
   @media (max-width:860px){
     .id-grid, .color-grid, .type-trio, .app-grid, .dl-row, .donts, .rules{ grid-template-columns:1fr; }
     .pv-grid, .arch-row, .voice-examples{ grid-template-columns:1fr; }
     .mockup-grid{ column-count:1; }
+    .stk-grid{ grid-template-columns:repeat(2,1fr); }
     nav ul{ display:none; }
     .hero h1{ font-size:30px; }
   }
@@ -411,12 +419,12 @@
 
     <div class="mockup-grid">
       <div class="mockup-item"><img src="assets/mockup-tshirt.jpg" alt="Camiseta STRYP"><div class="cap"><p>Camiseta oversized, frente e verso</p></div></div>
-      <div class="mockup-item"><img src="assets/mockup-bone.jpg" alt="Boné STRYP"><div class="cap"><p>Boné</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-bone.jpg" alt="Papelaria e boné STRYP"><div class="cap"><p>Papelaria e boné</p></div></div>
       <div class="mockup-item"><img src="assets/mockup-garrafa.jpg" alt="Garrafa STRYP"><div class="cap"><p>Garrafa térmica</p></div></div>
       <div class="mockup-item"><img src="assets/mockup-bolsa.jpg" alt="Tote bag STRYP"><div class="cap"><p>Tote bag</p></div></div>
       <div class="mockup-item"><img src="assets/mockup-pins.jpg" alt="Pins STRYP"><div class="cap"><p>Pins esmaltados</p></div></div>
       <div class="mockup-item"><img src="assets/mockup-bone-pins.jpg" alt="Boné com pins STRYP"><div class="cap"><p>Boné, detalhe dos pins</p></div></div>
-      <div class="mockup-item"><img src="assets/mockup-papelaria.jpg" alt="Papelaria STRYP"><div class="cap"><p>Papelaria e acessórios</p></div></div>
+      <div class="mockup-item"><img src="assets/mockup-figurinhas.jpg" alt="Cartela de figurinhas STRYP"><div class="cap"><p>Cartela de figurinhas (adesivos)</p></div></div>
     </div>
   </div>
 </section>
@@ -486,6 +494,31 @@
       <div class="dl-row two">
         <a class="dl-item" href="assets/simbolo-padrao.png" download><span class="lbl">Padrão (rosa + bordô)</span><span class="ic">↓</span></a>
         <a class="dl-item" href="assets/simbolo-claro.png" download><span class="lbl">Claro (branco + bordô)</span><span class="ic">↓</span></a>
+      </div>
+    </div>
+
+    <div class="dl-group">
+      <h4>Figurinhas (adesivos)</h4>
+      <div class="dl-sub">Pacote completo</div>
+      <div class="dl-row two">
+        <a class="dl-item" href="assets/figurinhas/figurinhas-stryp.zip" download><span class="lbl">Todas as figurinhas (ZIP, PNG)</span><span class="ic">↓</span></a>
+        <a class="dl-item" href="assets/figurinhas/cartela-figurinhas-stryp.png" download><span class="lbl">Cartela completa (PNG)</span><span class="ic">↓</span></a>
+      </div>
+      <div class="dl-sub second">Uma a uma · PNG com fundo transparente</div>
+      <div class="stk-grid">
+        <a class="stk-item" href="assets/figurinhas/figurinha-01-icone-s.png" download><img src="assets/figurinhas/figurinha-01-icone-s.png" alt="Figurinha Ícone S"><span class="lbl">Ícone S<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-02-wordmark-stryp.png" download><img src="assets/figurinhas/figurinha-02-wordmark-stryp.png" alt="Figurinha Wordmark STRYP"><span class="lbl">Wordmark STRYP<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-03-rare-and-proud.png" download><img src="assets/figurinhas/figurinha-03-rare-and-proud.png" alt="Figurinha Rare & Proud"><span class="lbl">Rare & Proud<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-04-globo-stryp.png" download><img src="assets/figurinhas/figurinha-04-globo-stryp.png" alt="Figurinha Globo STRYP"><span class="lbl">Globo STRYP<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-05-mao-da-paz.png" download><img src="assets/figurinhas/figurinha-05-mao-da-paz.png" alt="Figurinha Mão da paz"><span class="lbl">Mão da paz<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-06-asterisco.png" download><img src="assets/figurinhas/figurinha-06-asterisco.png" alt="Figurinha Asterisco"><span class="lbl">Asterisco<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-07-street-people.png" download><img src="assets/figurinhas/figurinha-07-street-people.png" alt="Figurinha Street People"><span class="lbl">Street People<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-08-codigo-de-barras.png" download><img src="assets/figurinhas/figurinha-08-codigo-de-barras.png" alt="Figurinha Código de barras"><span class="lbl">Código de barras<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-09-smiley.png" download><img src="assets/figurinhas/figurinha-09-smiley.png" alt="Figurinha Smiley spray"><span class="lbl">Smiley spray<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-10-coroa.png" download><img src="assets/figurinhas/figurinha-10-coroa.png" alt="Figurinha Coroa"><span class="lbl">Coroa<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-11-estrela.png" download><img src="assets/figurinhas/figurinha-11-estrela.png" alt="Figurinha Estrela"><span class="lbl">Estrela<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-12-etiqueta-stryp.png" download><img src="assets/figurinhas/figurinha-12-etiqueta-stryp.png" alt="Figurinha Etiqueta STRYP"><span class="lbl">Etiqueta STRYP<span class="ic">↓</span></span></a>
+        <a class="stk-item" href="assets/figurinhas/figurinha-13-selo-rare-people.png" download><img src="assets/figurinhas/figurinha-13-selo-rare-people.png" alt="Figurinha Selo Rare People"><span class="lbl">Selo Rare People<span class="ic">↓</span></span></a>
       </div>
     </div>
   </div>
