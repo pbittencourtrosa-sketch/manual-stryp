@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="694mm" height="772mm" viewBox="-25 -25 694 772">
+<g id="FACA" fill="none">
+<path d="M186.99 264.99 L186.99 265.01 L186.99 267.99 L106.99 279.99 L106.99 352.01 L186.47 354.99 L96.99 354.99 L96.99 357.99 L9.99 357.99 L9.99 394.99 L-0.01 394.99 L-0.01 425.01 L9.99 425.01 L9.99 464.99 L-0.01 464.99 L-0.01 495.01 L9.99 495.01 L9.99 532.01 L96.99 532.01 L96.99 535.01 L186.47 535.01 L106.99 537.99 L106.99 610.01 L186.99 622.01 L186.99 625.01 L189.99 625.01 L189.99 712.01 L236.99 712.01 L236.99 722.01 L267.01 722.01 L267.01 712.01 L376.99 712.01 L376.99 722.01 L407.01 722.01 L407.01 712.01 L454.01 712.01 L454.01 625.01 L457.01 625.01 L457.01 622.01 L537.01 610.01 L537.01 537.99 L457.53 535.01 L547.01 535.01 L547.01 532.01 L634.01 532.01 L634.01 495.01 L644.01 495.01 L644.01 464.99 L634.01 464.99 L634.01 425.01 L644.01 425.01 L644.01 394.99 L634.01 394.99 L634.01 357.99 L547.01 357.99 L547.01 354.99 L457.53 354.99 L537.01 352.01 L537.01 279.99 L457.01 267.99 L457.01 265.01 L457.01 264.99 L457.01 260.01 L539.01 252.01 L539.01 99.99 L457.01 89.99 L457.01 84.99 L451.01 84.99 L451.01 18.00 L435.00 1.99 L209.00 1.99 L192.99 18.00 L192.99 84.99 L186.99 84.99 L186.99 89.99 L104.99 99.99 L104.99 252.01 L186.99 260.01 L186.99 264.99Z " stroke="#EC008C" stroke-width="0.5"/>
+<polygon points="190.00,395.00 193.00,395.00 193.00,425.00 190.00,425.00" stroke="#EC008C" stroke-width="0.5"/>
+<polygon points="190.00,465.00 193.00,465.00 193.00,495.00 190.00,495.00" stroke="#EC008C" stroke-width="0.5"/>
+<polygon points="451.00,395.00 454.00,395.00 454.00,425.00 451.00,425.00" stroke="#EC008C" stroke-width="0.5"/>
+<polygon points="451.00,465.00 454.00,465.00 454.00,495.00 451.00,495.00" stroke="#EC008C" stroke-width="0.5"/>
+<polygon points="237.00,529.00 267.00,529.00 267.00,532.00 237.00,532.00" stroke="#EC008C" stroke-width="0.5"/>
+<polygon points="377.00,529.00 407.00,529.00 407.00,532.00 377.00,532.00" stroke="#EC008C" stroke-width="0.5"/>
+<line x1="193" y1="85" x2="451" y2="85" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="187" y1="265" x2="457" y2="265" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="187" y1="355" x2="457" y2="355" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="187" y1="535" x2="457" y2="535" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="190" y1="625" x2="454" y2="625" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="187" y1="90" x2="187" y2="260" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="457" y1="90" x2="457" y2="260" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="187" y1="268" x2="187" y2="355" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="457" y1="268" x2="457" y2="355" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="187" y1="355" x2="187" y2="535" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="457" y1="355" x2="457" y2="535" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="97" y1="358" x2="97" y2="532" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="547" y1="358" x2="547" y2="532" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="187" y1="535" x2="187" y2="622" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+<line x1="457" y1="535" x2="457" y2="622" stroke="#00AEEF" stroke-width="0.5" stroke-dasharray="5 3"/>
+</g>
+</svg>
